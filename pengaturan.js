@@ -22,5 +22,5 @@ const CONFIG_APP = {
     // 4. Nomor WA admin (penerima list foto). Format 628xxx.
     //    Jika mode server aktif, nomor ini bisa diubah dari generatorLink (Pengaturan Studio)
     //    dan nilai di sini hanya menjadi cadangan.
-    //whatsappAdmin: "62821000000000" // <-- Ganti dengan nomor WA admin
+    //whatsappAdmin: "6285706738216" // <-- Ganti dengan nomor WA admin
 };
