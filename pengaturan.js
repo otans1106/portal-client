@@ -7,17 +7,17 @@ const CONFIG_APP = {
     // 1. Nama Studio Foto Anda (Akan tampil di header dan portal klien)
     //    Jika mode server aktif, nama ini bisa diubah dari generatorLink (Pengaturan Studio)
     //    dan nilai di sini hanya menjadi cadangan.
-    //namaVendor: "Portal Client",
+    //namaVendor: "Sylog Lens Art",
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
-    //googleApiKey: "AIzaSyAZczbLeVTXl-QKqLDJFWQLCd-lW9jqqxo",
+    //googleApiKey: "AIzaSyBe1yTH7JdvwTurlLjuLd9WwuwRpkDe4xw",
 
     // 3. URL Server (Google Apps Script Web App) - OPSIONAL
     //    Isi dengan URL hasil Deploy > Web app dari Code.gs (lihat PANDUAN_SERVER.md).
     //    Jika diisi: pilihan klien tersimpan otomatis ke Google Sheet, batas waktu dicek
     //    oleh server, dan link ke klien menjadi pendek (?c=KODE).
     //    Jika dikosongkan (""): aplikasi berjalan seperti biasa tanpa server.
-    urlServer: "",
+    urlServer: "https://script.google.com/macros/s/AKfycbxpwi4mxR8gHt78E5nPxtlvvhc9ztfLePsUoqw8l-OMQSO-WykXokaS6_glzDuaDMYd7A/exec",
 
     // 4. Nomor WA admin (penerima list foto). Format 628xxx.
     //    Jika mode server aktif, nomor ini bisa diubah dari generatorLink (Pengaturan Studio)
